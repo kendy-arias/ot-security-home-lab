@@ -29,6 +29,18 @@ The environment will be built using two computers and an isolated laboratory net
 - Linux
 - Git and GitHub
 
+
 ## Project Status
 
-<em>In progress — Initial planning and repository setup.</em>
+**Current phase: Hardware preparation and laboratory planning**
+
+- [x] Create public GitHub repository.
+- [x] Define project objectives and initial scope.
+- [ ] Inspect available hardware and system specifications.
+- [ ] Prepare the computers for laboratory deployment.
+- [ ] Design the isolated laboratory network.
+- [ ] Deploy the simulated PLC and HMI.
+- [ ] Configure Modbus TCP communication.
+- [ ] Perform network monitoring and security experiments.
+- [ ] Document results and technical findings.
+
